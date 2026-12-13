@@ -1481,7 +1481,7 @@ const dict = {
     ],
     contactEyebrow: "Kontak",
     contactTitle: "HUBUNGI SAYA",
-    contactDesc: "Terbuka untuk kolaborasi di bidang data engineering dan riset.",
+    contactDesc: "Terbuka untuk kolaborasi di bidang AI dan riset.",
     contactForm: {
       name: "Nama",
       email: "Email",
@@ -1619,7 +1619,7 @@ const dict = {
     ],
     contactEyebrow: "Contact",
     contactTitle: "GET IN TOUCH",
-    contactDesc: "Open to collaboration in data engineering and research.",
+    contactDesc: "Open to collaboration in AI and research.",
     contactForm: {
       name: "Name",
       email: "Email",
@@ -2074,22 +2074,22 @@ function Profile() {
       k: "Fokus",
       kEn: "Focus",
       Icon: Layers,
-      v: "Pengelolaan Data, Pemodelan Sistem, & Pengembangan Web",
-      vEn: "Data Management, System Modeling & Web Development",
+      v: "AI Data, Sistem Cerdas, & Build AI",
+      vEn: "AI Data, Smart Systems & AI Build",
     },
     {
       k: "Pendekatan",
       kEn: "Approach",
       Icon: Compass,
-      v: "Selalu antusias belajar berbagai hal baru, menikmati proses belajar yang mendalam, dan menerjemahkan gagasan kompleks menjadi solusi yang fungsional",
-      vEn: "Always enthusiastic to explore new things, enjoying deep learning and translating complex ideas into functional solutions",
+      v: "Selalu antusias menjelajahi teknologi baru, menikmati proses belajar yang mendalam, dan merancang konsep solusi yang dibangun dengan AI tools",
+      vEn: "Always enthusiastic to explore new technologies, enjoying in-depth learning and designing solution concepts built with AI tools",
     },
     {
       k: "Eksplorasi",
       kEn: "Exploration",
       Icon: Lightbulb,
-      v: "Aktif memperluas wawasan melalui pengembangan web secara mandiri dan berkelanjutan",
-      vEn: "Actively expanding horizons through independent and continuous web development",
+      v: "Aktif memperluas wawasan melalui pembangunan berbasis AI secara mandiri dan berkelanjutan",
+      vEn: "Actively expanding horizons through independent and continuous AI-based development",
     },
   ];
   const goDashboard = () => scrollToId("activity");
@@ -2249,28 +2249,28 @@ function Profile() {
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
                   <Layers size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
-                    {isId ? "Pengelolaan Data" : "Data Management"}
+                    {isId ? "AI Data" : "AI Data"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    ETL & Validation
+                    Ekstraksi via AI
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
                   <Compass size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
-                    {isId ? "Pemodelan Sistem" : "System Modeling"}
+                    {isId ? "Sistem AI" : "Smart Systems"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    Relational / Graph
+                    Pemodelan Cerdas
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
                   <Lightbulb size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
-                    {isId ? "Pengembangan Web" : "Web Development"}
+                    {isId ? "AI Build" : "AI Build"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    Reactive Core
+                    Implementasi AI
                   </p>
                 </div>
               </div>
