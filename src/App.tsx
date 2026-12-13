@@ -2252,7 +2252,7 @@ function Profile() {
                     {isId ? "AI Data" : "AI Data"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    Ekstraksi via AI
+                    Data via AI
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
