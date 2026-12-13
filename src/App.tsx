@@ -2827,7 +2827,7 @@ const projects = [
     no: "03",
     title: "sipedas",
     kind: "Web Application",
-    category: "data" as const,
+    category: "web" as const,
     desc: {
       id: "Sistem Integrasi, Pencarian, dan Analisis Data Statistik (SIPEDAS) — platform terpadu digitalisasi, ekstraksi cerdas, dan analisis deret waktu multi-tahun publikasi data statistik resmi BPS Kabupaten Tasikmalaya.",
       en: "Integration, Search, and Statistical Data Analysis System (SIPEDAS) — an integrated platform for digitalization, smart extraction, and multi-year time-series analysis of official statistical publications from BPS Kabupaten Tasikmalaya.",
@@ -3851,7 +3851,6 @@ function Projects() {
                       className="font-mono text-xs uppercase tracking-[0.2em]"
                       style={{ color: WARM.terracotta }}
                     >
-                      {active.kind}
                       {(() => {
                         const c = (active as { category?: keyof typeof CATEGORY_META }).category;
                         if (!c) return null;
@@ -3955,15 +3954,6 @@ function Projects() {
                                 {(t.projectModal as { articleCta: string }).articleCta}{" "}
                                 <ArrowUpRight size={14} />
                               </motion.button>
-                              <motion.button
-                                onClick={() => setActive(null)}
-                                whileHover={{ y: -1, scale: 1.01 }}
-                                whileTap={{ scale: 0.98, y: 1 }}
-                                transition={{ type: "spring", stiffness: 420, damping: 18 }}
-                                className="warm-btn ghost sm"
-                              >
-                                {t.projectModal.close}
-                              </motion.button>
                             </>
                           );
                         }
@@ -3984,15 +3974,6 @@ function Projects() {
                                 {(t.projectModal as { openDemo: string }).openDemo}{" "}
                                 <ArrowUpRight size={14} />
                               </motion.button>
-                              <motion.button
-                                onClick={() => setActive(null)}
-                                whileHover={{ y: -1, scale: 1.01 }}
-                                whileTap={{ scale: 0.98, y: 1 }}
-                                transition={{ type: "spring", stiffness: 420, damping: 18 }}
-                                className="warm-btn ghost sm"
-                              >
-                                {t.projectModal.close}
-                              </motion.button>
                             </>
                           );
                         }
@@ -4006,15 +3987,6 @@ function Projects() {
                               className="warm-btn primary sm text-white"
                             >
                               {t.projectModal.cta} <ArrowUpRight size={14} />
-                            </motion.button>
-                            <motion.button
-                              onClick={() => setActive(null)}
-                              whileHover={{ y: -1, scale: 1.01 }}
-                              whileTap={{ scale: 0.98, y: 1 }}
-                              transition={{ type: "spring", stiffness: 420, damping: 18 }}
-                              className="warm-btn ghost sm"
-                            >
-                              {t.projectModal.close}
                             </motion.button>
                           </>
                         );
