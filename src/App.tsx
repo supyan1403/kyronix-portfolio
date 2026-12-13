@@ -2180,7 +2180,7 @@ function Profile() {
           </motion.div>
           <div
             style={{ y: titleY } as unknown as Record<string, unknown>}
-            className="flex flex-col gap-3 will-change-transform md:col-span-5 md:pl-2"
+            className="flex flex-col gap-8 will-change-transform md:col-span-5 md:pl-2"
           >
             {/* System-spec layout - Origin / Fokus stack / Pendekatan+Eksplorasi */}
             {/* Origin */}
