@@ -2245,7 +2245,7 @@ function Profile() {
                   {isId ? "FOKUS SISTEM" : "SYSTEM FOCUS"}
                 </span>
               </div>
-              <div className="relative z-10 grid sm:grid-cols-3 gap-4">
+              <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-4">
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
                   <Layers size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
@@ -2261,7 +2261,7 @@ function Profile() {
                     {isId ? "Sistem AI" : "Smart Systems"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    Pemodelan Cerdas
+                    {isId ? "Pemodelan Cerdas" : "Smart Modeling"}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
@@ -2270,7 +2270,7 @@ function Profile() {
                     {isId ? "AI Build" : "AI Build"}
                   </p>
                   <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
-                    Implementasi AI
+                    {isId ? "Implementasi AI" : "AI Implementation"}
                   </p>
                 </div>
               </div>
