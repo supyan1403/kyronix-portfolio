@@ -2210,7 +2210,7 @@ function Profile() {
               <p className="font-sans text-[20px] md:text-[26px] font-bold uppercase leading-[1.15] tracking-[0.02em] text-ink">
                 {(isId ? rows[0].v : rows[0].vEn).toUpperCase()}
               </p>
-              <div className="flex items-center gap-x-3 gap-y-1 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+              <div className="flex items-center gap-x-3 gap-y-1 font-mono text-[11px] md:text-[12px] uppercase tracking-[0.12em] text-muted">
                 <span>COORDS -7.32° S, 108.22° E</span>
                 <span className="mx-1 h-[1px] w-px bg-border/40"></span>
                 <span>TIMEZONE WIB (UTC+07:00)</span>
@@ -2411,7 +2411,7 @@ type Tile = {
 const stackGallery: { id: string; title: Record<Lang, string>; tiles: Tile[] }[] = [
   {
     id: "bahasa",
-    title: { id: "Bahasa", en: "Languages" },
+    title: { id: "Teknologi", en: "Technologies" },
     tiles: [
       { label: "PHP", src: "/icons/php.svg", brand: true, color: "#8892BF" },
       { label: "JavaScript", src: "/icons/javascript.svg", brand: true, color: "#F7DF1E" },
@@ -2445,7 +2445,7 @@ const stackGallery: { id: string; title: Record<Lang, string>; tiles: Tile[] }[]
   },
   {
     id: "tools",
-    title: { id: "Tools & Workflow", en: "Tools & Workflow" },
+    title: { id: "Alat & Alur Kerja", en: "Tools & Workflow" },
     tiles: [
       { label: "VS Code", src: "/icons/vscode.svg", brand: true, color: "#007ACC" },
       { label: "Git", Icon: SiGit, brand: true, color: "#F05032" },
@@ -2457,7 +2457,7 @@ const stackGallery: { id: string; title: Record<Lang, string>; tiles: Tile[] }[]
   },
   {
     id: "iot",
-    title: { id: "IoT & Hardware", en: "IoT & Hardware" },
+    title: { id: "IoT & Perangkat Keras", en: "IoT & Hardware" },
     tiles: [
       { label: "ESP32", Icon: SiEspressif, brand: true, color: "#E7352C" },
     ],
