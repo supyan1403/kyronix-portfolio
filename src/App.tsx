@@ -2826,7 +2826,7 @@ const projects = [
   {
     no: "03",
     title: "sipedas",
-    kind: "Data Engineering · ETL",
+    kind: "Web Application",
     category: "data" as const,
     desc: {
       id: "Sistem Integrasi, Pencarian, dan Analisis Data Statistik (SIPEDAS) — platform terpadu digitalisasi, ekstraksi cerdas, dan analisis deret waktu multi-tahun publikasi data statistik resmi BPS Kabupaten Tasikmalaya.",
@@ -2845,7 +2845,7 @@ const projects = [
   {
     no: "04",
     title: "Kulinara - Kuliner Nusantara",
-    kind: "Pengembangan Web · Concept",
+    kind: "Web Application · Concept",
     category: "web" as const,
     desc: {
       id: "Aplikasi konsep untuk eksplorasi kuliner Nusantara, pelacakan nutrisi terstruktur, dan estimasi anggaran memasak.",
@@ -3581,11 +3581,26 @@ function Projects() {
             <div aria-hidden className="shrink-0 w-2" />
           </div>
 
-          {/* Petunjuk geser mobile */}
-          <div className="md:hidden mt-4 flex items-center gap-2 justify-center font-mono text-[11px] font-bold uppercase tracking-widest text-terracotta">
-            <span className="text-xs">←</span>
-            {lang === "id" ? "Geser kartu" : "Swipe cards"}
-            <span className="text-xs">→</span>
+          {/* Dot pagination mobile */}
+          <div className="md:hidden mt-4 flex items-center gap-2 justify-center">
+            {projects.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => {
+                  const el = scrollerRef.current;
+                  if (el) {
+                    const card = el.children[i];
+                    if (card) {
+                      card.scrollIntoView({ behavior: "smooth", inline: "center" });
+                    }
+                  }
+                  setCenterIdx(i);
+                }}
+                className={`w-2 h-2 rounded-full transition-all duration-300 ${centerIdx % projects.length === i ? "bg-terracotta" : "bg-border/40 hover:bg-terracotta/50"}`}
+                aria-label={`Kartu ${i + 1}`}
+                aria-pressed={centerIdx % projects.length === i}
+              />
+            ))}
           </div>
 
           {/* Coverflow stacked arc - desktop md+ : FEATURED di depan, samping tumpuk ke belakang */}
@@ -5975,8 +5990,7 @@ function Contact() {
           <div onClick={(e) => e.stopPropagation()} className="w-full max-w-md rounded-2xl border border-border bg-cream p-6 shadow-2xl">
             <h3 className="font-display text-lg font-extrabold tracking-[0.02em] text-ink">{lang === "id" ? "CV Belum Tersedia" : "CV Not Yet Available"}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{lang === "id" ? "CV belum diunggah. Silakan hubungi saya via email untuk permintaan CV." : "CV is not yet uploaded. Please contact me via email to request a CV."}</p>
-            <div className="mt-5 flex justify-end gap-2">
-              <button onClick={() => setShowCvModal(false)} className="warm-btn ghost">{lang === "id" ? "Tutup" : "Close"}</button>
+            <div className="mt-5 flex justify-center">
               <a href="mailto:supyansauri47@gmail.com" className="warm-btn primary">Email Me</a>
             </div>
           </div>
