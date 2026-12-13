@@ -2211,9 +2211,7 @@ function Profile() {
                 {(isId ? rows[0].v : rows[0].vEn).toUpperCase()}
               </p>
               <div className="flex items-center gap-x-3 gap-y-1 font-mono text-[11px] md:text-[12px] uppercase tracking-[0.12em] text-muted">
-                <span>COORDS -7.32° S, 108.22° E</span>
-                <span className="mx-1 h-[1px] w-px bg-border/40"></span>
-                <span>TIMEZONE WIB (UTC+07:00)</span>
+                <span>&nbsp;</span>
               </div>
             </motion.div>
             {/* Fokus stack */}
