@@ -1427,14 +1427,14 @@ const dict = {
       ctaPrimary: "Hubungi Saya",
       ctaSecondary: "Jelajahi Hasil",
       tagline: "DARI IDE KE INFRA.",
-      desc: "Membangun solusi digital dengan workflow AI-native — dari konsep hingga implementasi, setiap gagasan direalisasikan menggunakan AI tools secara menyeluruh, termasuk proses codingnya.",
+      desc: "Membangun solusi digital dengan workflow AI-native — dari konsep hingga implementasi, setiap gagasan direalisasikan menggunakan AI tools secara menyeluruh.",
     },
     profile: {
       eyebrow: "DI BALIK KYRONIX",
       title: "HALO, SAYA SUPYAN SAURI",
       name: "Supyan Sauri",
       role: "AI-Native Builder - Data & Web Systems",
-      bio: "Dengan ketertarikan tinggi pada eksplorasi teknologi baru, saya merancang konsep setiap solusi dan membangunnya secara menyeluruh menggunakan AI tools, termasuk proses codingnya.",
+      bio: "Dengan ketertarikan tinggi pada eksplorasi teknologi baru, saya merancang konsep setiap solusi dan membangunnya secara menyeluruh menggunakan AI tools.",
       ctaPrimary: "MASUK LAB",
       ctaSecondary: "HUBUNGI SAYA",
       ctaDashboard: "LIHAT AKTIVITAS",
@@ -1469,7 +1469,7 @@ const dict = {
       },
       {
         title: "Rakit",
-        desc: "Merancang dan membangun sistem secara menyeluruh menggunakan AI tools, termasuk proses codingnya.",
+        desc: "Merancang dan membangun sistem secara menyeluruh menggunakan AI tools.",
         tags: ["AI-NATIVE BUILD", "AI TOOLS"],
       },
       {
@@ -1567,14 +1567,14 @@ const dict = {
       ctaPrimary: "Contact Me",
       ctaSecondary: "Explore Builds",
       tagline: "FROM IDEA TO INFRA.",
-      desc: "Building digital solutions with an AI-native workflow — from concept to implementation, every idea is realized end-to-end using AI tools, including the coding process.",
+      desc: "Building digital solutions with an AI-native workflow — from concept to implementation, every idea is realized end-to-end using AI tools.",
     },
     profile: {
       eyebrow: "BEHIND KYRONIX",
       title: "HI, I AM SUPYAN SAURI",
       name: "Supyan Sauri",
       role: "AI-Native Builder - Data & Web Systems",
-      bio: "With a strong interest in exploring new technologies, I design the concept for every solution and build it end-to-end using AI tools, including the coding process.",
+      bio: "With a strong interest in exploring new technologies, I design the concept for every solution and build it end-to-end using AI tools.",
       ctaPrimary: "Enter Lab",
       ctaSecondary: "Contact Me",
       ctaDashboard: "VIEW ACTIVITY",
@@ -1607,7 +1607,7 @@ const dict = {
       },
       {
         title: "Assemble",
-        desc: "Designing and building systems end-to-end using AI tools, including the coding process.",
+        desc: "Designing and building systems end-to-end using AI tools.",
         tags: ["AI-NATIVE BUILD", "AI TOOLS"],
       },
       {
