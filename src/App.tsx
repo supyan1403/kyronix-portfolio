@@ -1428,14 +1428,14 @@ const dict = {
       ctaPrimary: "Hubungi Saya",
       ctaSecondary: "Jelajahi Hasil",
       tagline: "DARI IDE KE INFRA.",
-      desc: "Sebagai seorang system architect yang mengandalkan perangkat modern, cara saya memadukan proses penelitian, pemodelan sistem, dan pengembangan web untuk mewujudkan gagasan menjadi solusi fungsional yang terstruktur.",
+      desc: "Membangun solusi digital dengan workflow AI-native — dari konsep hingga implementasi, setiap gagasan direalisasikan menggunakan AI tools secara menyeluruh, termasuk proses codingnya.",
     },
     profile: {
       eyebrow: "DI BALIK KYRONIX",
       title: "HALO, SAYA SUPYAN SAURI",
       name: "Supyan Sauri",
-      role: "System Architect - Data & Web Systems",
-      bio: "Memiliki ketertarikan tinggi terhadap proses pembelajaran mendalam serta eksplorasi teknologi baru. Melalui pemodelan sistem yang terstruktur dan pengembangan web secara berkelanjutan, cara saya menterjemahkan berbagai gagasan kompleks menjadi solusi yang fungsional dan andal",
+      role: "AI-Native Builder - Data & Web Systems",
+      bio: "Dengan ketertarikan tinggi pada eksplorasi teknologi baru, saya merancang konsep setiap solusi dan membangunnya secara menyeluruh menggunakan AI tools, termasuk proses codingnya.",
       ctaPrimary: "MASUK LAB",
       ctaSecondary: "HUBUNGI SAYA",
       ctaDashboard: "LIHAT AKTIVITAS",
@@ -1461,7 +1461,7 @@ const dict = {
     labEyebrow: "Cara Kerja",
     labTitle: "CARA SAYA BEKERJA.",
     labDesc:
-      "Memahami masalah secara presisi, merancang solusi yang andal, dan memastikan eksekusi yang berdampak nyata.",
+      "Merancang konsep solusi dengan presisi, dan membangunnya secara menyeluruh menggunakan AI tools hingga solusi siap digunakan.",
     labSteps: [
       {
         title: "Pahami",
@@ -1470,13 +1470,13 @@ const dict = {
       },
       {
         title: "Rakit",
-        desc: "Mengorkestrasi perangkat modern dan kecerdasan buatan untuk merakit sistem yang fungsional secara terstruktur.",
-        tags: ["OTOMASI PYTHON", "ROUTER API"],
+        desc: "Merancang dan membangun sistem secara menyeluruh menggunakan AI tools, termasuk proses codingnya.",
+        tags: ["AI-NATIVE BUILD", "AI TOOLS"],
       },
       {
         title: "Jalankan",
         desc: "Meluncurkan sistem ke lingkungan produksi, memantau performa, dan memastikan seluruh fungsi berjalan optimal.",
-        tags: ["PIPELINE ETL", "POSTGRESQL", "KYRONIX.MY.ID"],
+        tags: ["AI DEPLOY", "PRODUKSI", "KYRONIX.MY.ID"],
       },
     ],
     contactEyebrow: "Kontak",
@@ -1520,7 +1520,7 @@ const dict = {
       all: "Semua",
       research: "Penelitian",
       iot: "IoT Project",
-      webapp: "Pengembangan Web",
+      webapp: "Aplikasi Web",
     },
     projectModal: {
       title: "Belum Tersedia",
@@ -1532,6 +1532,9 @@ const dict = {
       articleTitle: "Artikel Riset Tersedia",
       articleBody:
         "Ini adalah riset, bukan demo web. Dokumen lengkap tersedia sebagai PDF - baca langsung atau unduh untuk offline.",
+      demoTitle: "Live Demo Tersedia",
+      demoBody: "Project ini sudah online. Buka langsung di browser untuk mencobanya lewat tombol di bawah.",
+      openDemo: "Buka Demo ↗",
       conceptLabel: "KONSEP",
       conceptInitialLabel: "KONSEP AWAL",
       cta: "Hubungi saya untuk preview",
@@ -1565,14 +1568,14 @@ const dict = {
       ctaPrimary: "Contact Me",
       ctaSecondary: "Explore Builds",
       tagline: "FROM IDEA TO INFRA.",
-      desc: "As a system architect leveraging modern tools, the way I combine research, system modeling, and web development to turn ideas into structured, functional solutions.",
+      desc: "Building digital solutions with an AI-native workflow — from concept to implementation, every idea is realized end-to-end using AI tools, including the coding process.",
     },
     profile: {
       eyebrow: "BEHIND KYRONIX",
       title: "HI, I AM SUPYAN SAURI",
       name: "Supyan Sauri",
-      role: "System Architect - Data & Web Systems",
-      bio: "Highly interested in deep learning processes and exploration of new technologies. Through structured system modeling and continuous web development, the way I translate various complex ideas into functional and reliable solutions",
+      role: "AI-Native Builder - Data & Web Systems",
+      bio: "With a strong interest in exploring new technologies, I design the concept for every solution and build it end-to-end using AI tools, including the coding process.",
       ctaPrimary: "Enter Lab",
       ctaSecondary: "Contact Me",
       ctaDashboard: "VIEW ACTIVITY",
@@ -1596,7 +1599,7 @@ const dict = {
     labEyebrow: "How I Work",
     labTitle: "HOW I WORK.",
     labDesc:
-      "Understanding problems precisely, designing reliable solutions, and ensuring execution delivers real impact.",
+      "Designing solution concepts with precision, and building them end-to-end using AI tools until the solution is ready to use.",
     labSteps: [
       {
         title: "Understand",
@@ -1605,13 +1608,13 @@ const dict = {
       },
       {
         title: "Assemble",
-        desc: "Orchestrating modern tooling and AI to assemble a functional system in a structured way.",
-        tags: ["PYTHON AUTOMATION", "API ROUTERS"],
+        desc: "Designing and building systems end-to-end using AI tools, including the coding process.",
+        tags: ["AI-NATIVE BUILD", "AI TOOLS"],
       },
       {
         title: "Run",
         desc: "Launching the system into production, monitoring performance, and ensuring every function runs optimally.",
-        tags: ["ETL PIPELINES", "POSTGRESQL", "KYRONIX.MY.ID"],
+        tags: ["AI DEPLOY", "PRODUCTION", "KYRONIX.MY.ID"],
       },
     ],
     contactEyebrow: "Contact",
@@ -1655,7 +1658,7 @@ const dict = {
       all: "All",
       research: "Research",
       iot: "IoT Project",
-      webapp: "Pengembangan Web",
+      webapp: "Web Applications",
     },
     projectModal: {
       title: "Project Not Yet Available",
@@ -1667,6 +1670,9 @@ const dict = {
       articleTitle: "Research Article Available",
       articleBody:
         "This is a research project, not a web demo. The full paper is available as PDF - read inline or download for offline.",
+      demoTitle: "Live Demo Available",
+      demoBody: "This project is live. Open it in your browser to try it out via the button below.",
+      openDemo: "Open Demo ↗",
       conceptLabel: "CONCEPT",
       conceptInitialLabel: "INITIAL CONCEPT",
       cta: "Contact me for a preview",
@@ -2187,25 +2193,28 @@ function Profile() {
                   : ({ opacity: 0, y: 10 } as unknown as Record<string, unknown>)
               }
               transition={{ duration: 0.6, ease: EASE, delay: inView ? 0.36 : 0.04 }}
-              className="warm-card p-4"
+              className="relative flex flex-col gap-3"
             >
-              <div className="flex items-start justify-between gap-3">
-                <div className="min-w-0 flex-1">
-                  <p className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-terracotta">
-                    <MapPin size={12} strokeWidth={1.9} />{" "}
-                    {isId ? "BASE NODE / ORIGIN" : "BASE NODE / ORIGIN"}
-                  </p>
-                  <p className="mt-2 font-sans text-[12.5px] font-bold uppercase leading-[1.4] tracking-[0.03em] text-ink">
-                    {(isId ? rows[0].v : rows[0].vEn).toUpperCase()}
-                  </p>
-                  <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
-                    <span>COORDS -7.32° S, 108.22° E</span>
-                    <span>TIMEZONE WIB (UTC+07:00)</span>
-                  </div>
-                </div>
-                <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center border border-terracotta/30 bg-terracotta/10 text-terracotta">
-                  <span className="h-2 w-2 rounded-full bg-terracotta live-dot" />
+              {/* trace line + node marker (BASE NODE tematik, bukan kotak monoton) */}
+              <div className="relative flex items-center gap-3">
+                <span className="flex-1 h-[1px] bg-border/40 relative">
+                  <span
+                    className="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-[1px] bg-terracotta"
+                    aria-hidden
+                  />
                 </span>
+                <span className="shrink-0 h-2.5 w-2.5 rounded-full bg-terracotta live-dot relative z-10" />
+                <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-terracotta">
+                  BASE NODE / ORIGIN
+                </span>
+              </div>
+              <p className="font-sans text-[20px] md:text-[26px] font-bold uppercase leading-[1.15] tracking-[0.02em] text-ink">
+                {(isId ? rows[0].v : rows[0].vEn).toUpperCase()}
+              </p>
+              <div className="flex items-center gap-x-3 gap-y-1 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+                <span>COORDS -7.32° S, 108.22° E</span>
+                <span className="mx-1 h-[1px] w-px bg-border/40"></span>
+                <span>TIMEZONE WIB (UTC+07:00)</span>
               </div>
             </motion.div>
             {/* Fokus stack */}
@@ -2217,40 +2226,57 @@ function Profile() {
                   : ({ opacity: 0, y: 10 } as unknown as Record<string, unknown>)
               }
               transition={{ duration: 0.6, ease: EASE, delay: inView ? 0.45 : 0.04 }}
-              className="warm-card p-4"
+              className="relative flex flex-col gap-4 group"
             >
-              <p className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-terracotta">
-                <Layers size={12} strokeWidth={1.9} /> {isId ? "FOKUS SISTEM" : "SYSTEM FOCUS"}
-              </p>
-              <div className="mt-3 grid grid-cols-3 gap-2">
-                <div className="border border-border/15 bg-cream/5 px-2 py-2.5 text-center">
+              {/* ambient glow di belakang panel - tidak ada kotak */}
+              <div
+                className="absolute -top-8 -left-8 h-[200px] w-[200px] rounded-full bg-terracotta/3 blur-[80px] pointer-events-none group-hover:bg-terracotta/6 transition-colors duration-700"
+                aria-hidden
+              />
+              <div className="relative flex items-center gap-3 z-10">
+                <span className="flex-1 h-[1px] bg-border/40 relative">
+                  <span className="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-[1px] bg-terracotta" aria-hidden />
+                </span>
+                <span className="shrink-0 relative z-10">
+                  <span className="h-2.5 w-2.5 rounded-full bg-terracotta live-dot ring-[2px] ring-terracotta/20" />
+                </span>
+                <Layers size={11} strokeWidth={1.8} className="text-terracotta shrink-0" />
+                <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-terracotta">
+                  {isId ? "FOKUS SISTEM" : "SYSTEM FOCUS"}
+                </span>
+              </div>
+              <div className="relative z-10 grid sm:grid-cols-3 gap-4">
+                <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
+                  <Layers size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
                     {isId ? "Pengelolaan Data" : "Data Management"}
                   </p>
-                  <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
+                  <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
                     ETL & Validation
                   </p>
                 </div>
-                <div className="border border-terracotta/40 bg-terracotta/15 px-2 py-2.5 text-center">
+                <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
+                  <Compass size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
                     {isId ? "Pemodelan Sistem" : "System Modeling"}
                   </p>
-                  <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
+                  <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
                     Relational / Graph
                   </p>
                 </div>
-                <div className="border border-border/15 bg-cream/5 px-2 py-2.5 text-center">
+                <div className="flex flex-col items-center gap-1.5 border-l border-border/20 pl-4 pt-2">
+                  <Lightbulb size={13} strokeWidth={1.8} className="text-terracotta mb-1" />
                   <p className="font-mono text-[10px] font-bold uppercase tracking-[0.06em] text-ink">
                     {isId ? "Pengembangan Web" : "Web Development"}
                   </p>
-                  <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
+                  <p className="mt-0 font-mono text-[9px] uppercase tracking-[0.06em] text-muted">
                     Reactive Core
                   </p>
                 </div>
               </div>
             </motion.div>
-            {/* Pendekatan + Eksplorasi - 2 col */}
-            <div className="grid gap-3 sm:grid-cols-2">
+            {/* Pendekatan + Eksplorasi */}
+            <div className="grid gap-4 sm:grid-cols-2">
               <motion.div
                 initial={{ opacity: 0, y: 10 } as unknown as Record<string, unknown>}
                 animate={
@@ -2259,14 +2285,29 @@ function Profile() {
                     : ({ opacity: 0, y: 10 } as unknown as Record<string, unknown>)
                 }
                 transition={{ duration: 0.6, ease: EASE, delay: inView ? 0.54 : 0.04 }}
-                className="warm-card flex flex-col p-4"
+                className="relative flex flex-col gap-3 group"
               >
-                <p className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-terracotta">
-                  <Compass size={12} strokeWidth={1.9} /> {isId ? "PENDEKATAN" : "APPROACH"}
-                </p>
-                <p className="mt-2 font-sans text-[12px] leading-relaxed text-muted">
-                  {isId ? rows[2].v : rows[2].vEn}
-                </p>
+                <div
+                  className="absolute -top-4 -left-4 h-[140px] w-[140px] rounded-full bg-terracotta/2 blur-[64px] pointer-events-none group-hover:bg-terracotta/5 transition-colors duration-700"
+                  aria-hidden
+                />
+                <div className="relative flex items-center gap-3 z-10">
+                  <span className="flex-1 h-[1px] bg-border/40 relative">
+                    <span className="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-[1px] bg-terracotta" aria-hidden />
+                  </span>
+                  <span className="shrink-0 relative z-10">
+                    <span className="h-2.5 w-2.5 rounded-full bg-terracotta live-dot ring-[2px] ring-terracotta/20" />
+                  </span>
+                  <Compass size={11} strokeWidth={1.8} className="text-terracotta shrink-0" />
+                  <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-terracotta">
+                    {isId ? "PENDEKATAN" : "APPROACH"}
+                  </span>
+                </div>
+                <div className="relative z-10 pl-4 pt-1 border-l border-terracotta/20">
+                  <p className="font-sans text-[13px] leading-relaxed text-ink/90">
+                    {isId ? rows[2].v : rows[2].vEn}
+                  </p>
+                </div>
               </motion.div>
               <motion.div
                 initial={{ opacity: 0, y: 10 } as unknown as Record<string, unknown>}
@@ -2276,14 +2317,29 @@ function Profile() {
                     : ({ opacity: 0, y: 10 } as unknown as Record<string, unknown>)
                 }
                 transition={{ duration: 0.6, ease: EASE, delay: inView ? 0.62 : 0.04 }}
-                className="warm-card flex flex-col p-4"
+                className="relative flex flex-col gap-3 group"
               >
-                <p className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-terracotta">
-                  <Lightbulb size={12} strokeWidth={1.9} /> {isId ? "EKSPLORASI" : "EXPLORATION"}
-                </p>
-                <p className="mt-2 font-sans text-[12px] leading-relaxed text-muted">
-                  {isId ? rows[3].v : rows[3].vEn}
-                </p>
+                <div
+                  className="absolute -top-4 -left-4 h-[140px] w-[140px] rounded-full bg-terracotta/2 blur-[64px] pointer-events-none group-hover:bg-terracotta/5 transition-colors duration-700"
+                  aria-hidden
+                />
+                <div className="relative flex items-center gap-3 z-10">
+                  <span className="flex-1 h-[1px] bg-border/40 relative">
+                    <span className="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-[1px] bg-terracotta" aria-hidden />
+                  </span>
+                  <span className="shrink-0 relative z-10">
+                    <span className="h-2.5 w-2.5 rounded-full bg-terracotta live-dot ring-[2px] ring-terracotta/20" />
+                  </span>
+                  <Lightbulb size={11} strokeWidth={1.8} className="text-terracotta shrink-0" />
+                  <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-terracotta">
+                    {isId ? "EKSPLORASI" : "EXPLORATION"}
+                  </span>
+                </div>
+                <div className="relative z-10 pl-4 pt-1 border-l border-terracotta/20">
+                  <p className="font-sans text-[13px] leading-relaxed text-ink/90">
+                    {isId ? rows[3].v : rows[3].vEn}
+                  </p>
+                </div>
               </motion.div>
             </div>
           </div>
@@ -2668,9 +2724,7 @@ function ProjectCard({
                 ? "SELESAI"
                 : "COMPLETED"
               : p.status === "LIVE NOW"
-                ? lang === "id"
-                  ? "SELESAI"
-                  : "COMPLETED"
+                ? "LIVE"
                 : p.status === "IN PROGRESS"
                   ? lang === "id"
                     ? "DALAM PENGERJAAN"
@@ -2775,21 +2829,22 @@ const projects = [
   },
   {
     no: "03",
-    title: "BPS PDF Publication ETL Pipeline",
+    title: "sipedas",
     kind: "Data Engineering · ETL",
     category: "data" as const,
     desc: {
-      id: "Pipeline ETL otomatis yang mem-parsing PDF publikasi BPS tidak terstruktur menjadi database relasional PostgreSQL.",
-      en: "Automated text-parsing pipeline converting unstructured BPS publication PDFs to relational PostgreSQL database.",
+      id: "Sistem Integrasi, Pencarian, dan Analisis Data Statistik (SIPEDAS) — platform terpadu digitalisasi, ekstraksi cerdas, dan analisis deret waktu multi-tahun publikasi data statistik resmi BPS Kabupaten Tasikmalaya.",
+      en: "Integration, Search, and Statistical Data Analysis System (SIPEDAS) — an integrated platform for digitalization, smart extraction, and multi-year time-series analysis of official statistical publications from BPS Kabupaten Tasikmalaya.",
     } as const,
     concept: {
-      id: "Transformasi publikasi Kabupaten Dalam Angka (PDF ratusan halaman, ribuan tabel) menjadi basis data relasional dinamis untuk pencarian indikator instan dan analisis deret waktu multi-tahun. Permasalahan: pencarian manual tidak efisien dan komparasi lintas tahun terbatas. Pendekatan: ekstraksi cerdas berbasis pdfplumber dan pypdf untuk nomor tabel, judul publikasi, satuan, serta header multi-level yang disinkronkan ke MySQL/SQLite/PostgreSQL melalui layanan FastAPI dengan antarmuka SPA Vanilla dan Bootstrap 5. Fitur utama meliputi dashboard eksekutif interaktif, kontrol akses berbasis peran dengan PBKDF2-HMAC-SHA256 dan lockout 5 menit, mesin deret waktu dengan Chart.js, editor sel langsung, serta deteksi dan resolusi anomali struktur kolom.",
-      en: "Transformation of Kabupaten Dalam Angka publications (hundred-page PDFs, thousands of tables) into a dynamic relational database for instant indicator search and multi-year time-series analysis. Problem: inefficient manual retrieval and limited YoY comparison. Approach: intelligent extraction via pdfplumber/pypdf for table numbers, titles, units, and multi-level headers synced to MySQL/SQLite/PostgreSQL through FastAPI with Vanilla SPA + Bootstrap 5. Key features: interactive executive dashboard, RBAC with PBKDF2-HMAC-SHA256 and 5-minute lockout, time-series engine with Chart.js, live cell editor, and structural anomaly detection and resolution.",
+      id: "SIPEDAS (Sistem Integrasi, Pencarian, dan Analisis Data Statistik) adalah platform terpadu Badan Pusat Statistik Kabupaten Tasikmalaya yang mentransformasi buku PDF publikasi resmi — termasuk Kabupaten Tasikmalaya Dalam Angka dengan ratusan hingga ribuan tabel — menjadi basis data relasional dinamis. Tiga masalah utama yang dijawab: indikator sulit dicari di antara ribuan halaman, publikasi tidak terintegrasi lintas tahun sehingga tren sulit dibandingkan, dan format statis yang tidak bisa langsung diolah. Solusinya: ekstraksi cerdas tabel PDF, pencarian indikator instan, perbandingan deret waktu multi-tahun, grafik garis & batang interaktif Chart.js, live cell editor, deteksi & resolusi anomali struktur kolom, dashboard eksekutif interaktif, serta keamanan berlapis RBAC dengan PBKDF2-HMAC-SHA256 dan lockout anti brute-force 5 menit.",
+      en: "SIPEDAS (Integration, Search, and Statistical Data Analysis System) is the integrated platform of BPS Kabupaten Tasikmalaya that transforms official publication PDFs — including the hundreds-of-tables Kabupaten Tasikmalaya Dalam Angka books — into a dynamic relational database. It solves three core problems: indicators buried across thousands of pages, publications that cannot be compared across years, and static data that cannot be analyzed directly. Solutions: smart PDF table extraction, instant indicator search, multi-year time-series comparison, interactive Chart.js line and bar charts, live cell editor, structural anomaly detection and resolution, an interactive executive dashboard, and layered security with RBAC, PBKDF2-HMAC-SHA256, and a 5-minute anti-brute-force lockout.",
     } as const,
-    stack: ["Python", "ETL", "PostgreSQL", "Pandas"],
-    status: "RESEARCH DONE",
+    stack: ["Python", "FastAPI", "PostgreSQL", "Chart.js"],
+    status: "LIVE NOW",
     statusTone: "violet" as const,
     tone: "violet" as const,
+    link: "https://sipedas.kyronix.my.id",
   },
   {
     no: "04",
@@ -2905,6 +2960,7 @@ function Projects() {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const scrollerInView = useInView(scrollerRef, { amount: 0.3 });
   const drag = useRef({ active: false, startX: 0, startLeft: 0, moved: false });
+  const magnetRaf = useRef(0);
   const [active, setActive] = useState<(typeof projects)[number] | null>(null);
   const [docHref, setDocHref] = useState<string | null>(null);
   const [centerIdx, setCenterIdx] = useState(0);
@@ -3219,6 +3275,48 @@ function Projects() {
     el.addEventListener("wheel", onWheelCapture, { passive: false });
     return () => el.removeEventListener("wheel", onWheelCapture as unknown as EventListener);
   }, []);
+  // Tarikan magnet: setelah drag lepas, kartu ditarik halus ke posisi tengah
+  // dengan easing ease-out-back (sedikit overshoot → kesan pegas/magnet)
+  const magnetToNearest = () => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    cancelAnimationFrame(magnetRaf.current);
+    const cards = Array.from(el.querySelectorAll<HTMLElement>("[data-karya-pos]"));
+    if (!cards.length) return;
+    const centerX = el.scrollLeft + el.clientWidth / 2;
+    let best = cards[0];
+    let bestDist = Infinity;
+    for (const c of cards) {
+      const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - centerX);
+      if (d < bestDist) {
+        bestDist = d;
+        best = c;
+      }
+    }
+    const target = best.offsetLeft - (el.clientWidth - best.offsetWidth) / 2;
+    const from = el.scrollLeft;
+    const delta = target - from;
+    if (Math.abs(delta) < 1) return;
+    el.style.scrollSnapType = "none";
+    el.style.scrollBehavior = "auto";
+    const dur = 460;
+    const start = performance.now();
+    const back = 0.9; // kekuatan overshoot pegas
+    const ease = (t: number) =>
+      1 + (back + 1) * Math.pow(t - 1, 3) + back * Math.pow(t - 1, 2);
+    const step = (now: number) => {
+      const p = Math.min(1, (now - start) / dur);
+      el.scrollLeft = from + delta * ease(p);
+      if (p < 1) {
+        magnetRaf.current = requestAnimationFrame(step);
+      } else {
+        el.scrollLeft = target;
+        el.style.scrollSnapType = "";
+        el.style.scrollBehavior = "smooth";
+      }
+    };
+    magnetRaf.current = requestAnimationFrame(step);
+  };
   const handleCta = () => {
     setActive(null);
     setTimeout(() => scrollToId("contact"), 120);
@@ -3371,6 +3469,7 @@ function Projects() {
             }}
             onPointerDown={(e) => {
               autoPauseRef.current = true;
+              cancelAnimationFrame(magnetRaf.current); // hentikan animasi magnet saat mulai drag baru
               // touch: serahkan ke native scroll + snap (drag custom hanya untuk mouse)
               if (e.pointerType !== "mouse") return;
               // biarkan click di kartu tetap jalan - drag cuma saat gerak horizontal cukup
@@ -3409,11 +3508,12 @@ function Projects() {
               // reset moved agak lambat biar onClick kartu bisa cek drag.moved
               const wasMoved = drag.current.moved;
               drag.current.active = false;
-              if (wasMoved)
+              if (wasMoved) {
                 setTimeout(() => {
                   drag.current.moved = false;
                 }, 180);
-              else drag.current.moved = false;
+                magnetToNearest();
+              } else drag.current.moved = false;
               setTimeout(
                 () => {
                   autoPauseRef.current = false;
@@ -3725,7 +3825,8 @@ function Projects() {
                   exit={{ y: 8, scale: 0.98, opacity: 0 }}
                   transition={{ type: "spring", stiffness: 380, damping: 24 }}
                   onClick={(e) => e.stopPropagation()}
-                  className="warm-card relative my-auto flex w-full max-w-[520px] max-h-[85dvh] flex-col overflow-hidden bg-surface text-left max-sm:max-h-[90dvh] md:max-h-[88dvh]"
+                  data-lenis-prevent=""
+                  className="warm-card relative my-auto flex w-full max-w-[520px] max-h-[88dvh] flex-col overflow-hidden bg-surface text-left max-sm:max-h-[92dvh] md:max-h-[90dvh]"
                 >
                   <button
                     onClick={() => setActive(null)}
@@ -3734,7 +3835,7 @@ function Projects() {
                   >
                     <X size={16} />
                   </button>
-                  <div className="flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain p-6 pb-7 md:p-7">
+                  <div className="flex min-h-0 flex-1 flex-col overflow-hidden p-5 pb-6 md:p-6">
                     <p
                       className="font-mono text-xs uppercase tracking-[0.2em]"
                       style={{ color: WARM.terracotta }}
@@ -3758,24 +3859,28 @@ function Projects() {
                         );
                       })()}
                     </p>
-                    <h3 className="mt-2 pr-8 font-display text-2xl font-normal uppercase leading-tight tracking-[0.14em] text-ink">
+                    <h3 className="mt-2 pr-8 font-display text-xl font-normal uppercase leading-tight tracking-[0.14em] text-ink">
                       {(active as { href?: string }).href
                         ? (t.projectModal as { articleTitle: string }).articleTitle
-                        : t.projectModal.title}
+                        : (active as { link?: string }).link
+                          ? (t.projectModal as { demoTitle: string }).demoTitle
+                          : t.projectModal.title}
                     </h3>
-                    <p className="mt-2 inline-block bg-terracotta px-2.5 py-1.5 font-mono text-xs font-black uppercase leading-none tracking-[0.22em] text-white">
+                    <p className="mt-2 inline-block bg-terracotta px-2 py-1 font-mono text-[11px] font-black uppercase leading-none tracking-[0.18em] text-white">
                       {active.title}
                     </p>
-                    <p className="mt-3 text-justify text-sm font-medium leading-relaxed text-ink max-md:text-left max-md:[hyphens:none]">
+                    <p className="mt-2 text-justify text-sm font-medium leading-relaxed text-ink max-md:text-left max-md:[hyphens:none]">
                       {(active as { href?: string }).href
                         ? (t.projectModal as { articleBody: string }).articleBody
-                        : active.status === "IN PROGRESS"
+                        : (active as { link?: string }).link
+                          ? (t.projectModal as { demoBody: string }).demoBody
+                          : active.status === "IN PROGRESS"
                           ? (t.projectModal as { inProgressBody: string }).inProgressBody
                           : active.status === "CONCEPT STAGE"
                             ? (t.projectModal as { conceptBody: string }).conceptBody
                             : t.projectModal.body}
                     </p>
-                    <div className="mt-6 flex flex-wrap gap-3">
+                    <div className="mt-4 flex flex-wrap gap-3">
                       {(() => {
                         const href = (active as { href?: string }).href;
                         const hasArticle = typeof href === "string" && href.length > 0;
@@ -3851,6 +3956,35 @@ function Projects() {
                             </>
                           );
                         }
+                        const link = (active as { link?: string }).link;
+                        const hasLink = typeof link === "string" && link.length > 0;
+                        if (hasLink) {
+                          return (
+                            <>
+                              <motion.button
+                                onClick={() => {
+                                  window.open(link!, "_blank", "noopener,noreferrer");
+                                }}
+                                whileHover={{ y: -1, scale: 1.01 }}
+                                whileTap={{ scale: 0.98, y: 1 }}
+                                transition={{ type: "spring", stiffness: 420, damping: 18 }}
+                                className="warm-btn primary sm text-white"
+                              >
+                                {(t.projectModal as { openDemo: string }).openDemo}{" "}
+                                <ArrowUpRight size={14} />
+                              </motion.button>
+                              <motion.button
+                                onClick={() => setActive(null)}
+                                whileHover={{ y: -1, scale: 1.01 }}
+                                whileTap={{ scale: 0.98, y: 1 }}
+                                transition={{ type: "spring", stiffness: 420, damping: 18 }}
+                                className="warm-btn ghost sm"
+                              >
+                                {t.projectModal.close}
+                              </motion.button>
+                            </>
+                          );
+                        }
                         return (
                           <>
                             <motion.button
@@ -3885,11 +4019,11 @@ function Projects() {
                         ? (t.projectModal as { conceptInitialLabel: string }).conceptInitialLabel
                         : (t.projectModal as { conceptLabel: string }).conceptLabel;
                       return (
-                        <div className="mt-6 flex flex-col border-t border-border/10 pt-4">
+                        <div className="mt-4 flex min-h-0 flex-1 flex-col border-t border-border/10 pt-3">
                           <p className="shrink-0 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-muted">
                             {label}
                           </p>
-                          <div className="mt-2 pr-1">
+                          <div className="modal-scroll mt-2 min-h-0 flex-1 overflow-y-auto overscroll-contain pr-1">
                             <p className="text-justify text-sm leading-relaxed text-ink/90 max-md:text-left max-md:[hyphens:none]">
                               {text}
                             </p>
@@ -3926,12 +4060,12 @@ const experience = [
     org: { id: "Universitas Siliwangi", en: "Siliwangi University" } as const,
     points: {
       id: [
-        "Fokus utama pada Data Engineering, Data Science, dan Data Analytics.",
-        "Tertarik pada riset yang memanfaatkan pemodelan untuk menerjemahkan kompleksitas menjadi solusi nyata.",
+        "Fokus utama pada membangun solusi data dengan pendekatan AI-native.",
+        "Terlibat dalam riset yang menggunakan AI tools untuk menerjemahkan kompleksitas menjadi solusi nyata.",
       ],
       en: [
-        "Core focus on Data Engineering, Data Science, and Data Analytics.",
-        "Passionate about research that leverages modeling to translate complexity into real-world solutions.",
+        "Core focus on building data solutions with an AI-native approach.",
+        "Involved in research that uses AI tools to translate complexity into real-world solutions.",
       ],
     } as const,
     tone: "coral" as const,
@@ -3950,13 +4084,13 @@ const experience = [
     } as const,
     points: {
       id: [
-        "Mengevaluasi, menguji, dan melakukan fine-tuning berbagai model Machine Learning dengan Python.",
-        "Melakukan Exploratory Data Analysis (EDA) dan data wrangling untuk menyiapkan dataset yang bersih.",
+        "Mengevaluasi, menguji, dan menyesuaikan berbagai model Machine Learning melalui workflow AI-native.",
+        "Melakukan analisis data eksplorasi dan penyediaan data bersih dengan bantuan AI tools.",
         "Berkolaborasi dalam alur kerja data science nyata dan analisis performa model.",
       ],
       en: [
-        "Evaluated, tested, and fine-tuned various Machine Learning models using Python.",
-        "Conducted Exploratory Data Analysis (EDA) and data wrangling to prepare clean datasets.",
+        "Evaluated, tested, and fine-tuned various Machine Learning models through an AI-native workflow.",
+        "Conducted exploratory data analysis and data wrangling with AI tool assistance.",
         "Collaborated on real-world data science workflows and model performance analysis.",
       ],
     } as const,
@@ -3977,13 +4111,13 @@ const experience = [
     } as const,
     points: {
       id: [
-        "Membangun pipeline ETL otomatis Python & SQL untuk mem-parsing dan menstandarisasi PDF publikasi BPS yang tidak terstruktur.",
-        "Mengelola penyimpanan relasional di PostgreSQL untuk mengoptimalkan akses data dan pelaporan statistik.",
+        "Membangun pipeline ETL otomatis untuk mem-parsing dan menstandarisasi PDF publikasi BPS yang tidak terstruktur menggunakan AI-native workflow.",
+        "Mengelola penyimpanan data relasional untuk pelaporan statistik melalui pembangunan berbasis AI.",
         "Bertugas sebagai Panitia Pelatihan Sensus Ekonomi 2026, mengelola pipeline data enumerator dari profil hingga penyaluran honor.",
       ],
       en: [
-        "Developed automated Python & SQL ETL pipelines to parse and standardize unstructured BPS publication PDFs.",
-        "Managed relational storage on PostgreSQL to optimize data accessibility and statistical reporting.",
+        "Developed automated ETL pipelines to parse and standardize unstructured BPS publication PDFs using AI-native workflow.",
+        "Managed relational data storage for statistical reporting through AI-based development.",
         "Served as Economic Census 2026 Training Committee, managing enumerator data pipelines from personal profiles to honor payment disbursements.",
       ],
     } as const,
@@ -4104,12 +4238,12 @@ function ExpRow({
     return (
       <div
         ref={ioRef}
-        className={`relative flex w-full items-center ${isLeft ? "md:justify-start" : "md:justify-end"} justify-end`}
+        className={`relative flex w-full items-center ${isLeft ? "lg:justify-start" : "lg:justify-end"} justify-end`}
       >
         <span
           data-dot
           aria-hidden
-          className="absolute left-[14px] top-8 z-20 flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[3px] bg-transparent md:left-1/2 md:top-1/2"
+          className="absolute left-[14px] top-8 z-20 flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[3px] bg-transparent lg:left-1/2 lg:top-1/2"
           style={dotStyleLow}
         >
           <span
@@ -4120,14 +4254,14 @@ function ExpRow({
         </span>
         {year ? (
           <span
-            className={`pointer-events-none hidden md:block absolute top-1/2 -translate-y-1/2 font-mono text-[11px] font-bold tracking-[0.16em] text-muted ${isLeft ? "left-[calc(50%+28px)]" : "right-[calc(50%+28px)] text-right"}`}
+            className={`pointer-events-none hidden lg:block absolute top-1/2 -translate-y-1/2 font-mono text-[11px] font-bold tracking-[0.16em] text-muted ${isLeft ? "left-[calc(50%+28px)]" : "right-[calc(50%+28px)] text-right"}`}
           >
             {year}
           </span>
         ) : null}
         <article
           onClick={onJump}
-          className={`warm-card relative z-[2] w-[calc(100%-56px)] shrink-0 cursor-pointer p-5 md:w-[440px] md:min-w-[440px] md:max-w-[440px] md:p-6 ${isLeft ? "md:mr-auto md:ml-0" : "md:ml-auto md:mr-0"}`}
+          className={`warm-card relative z-[2] w-[calc(100%-56px)] shrink-0 cursor-pointer p-5 lg:w-[440px] lg:min-w-[440px] lg:max-w-[440px] md:p-6 ${isLeft ? "lg:mr-auto lg:ml-0" : "lg:ml-auto lg:mr-0"}`}
           style={cardStyleLow}
         >
           <div className="flex items-start justify-between gap-4">
@@ -4135,7 +4269,7 @@ function ExpRow({
               <div className="flex flex-wrap items-center gap-2">
                 <Tag tone={e.tone}>{period}</Tag>
                 {year ? (
-                  <span className="inline-flex md:hidden items-center rounded-full border border-border bg-cream-deep px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest text-muted">
+                  <span className="inline-flex lg:hidden items-center rounded-full border border-border bg-cream-deep px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest text-muted">
                     {year}
                   </span>
                 ) : null}
@@ -4246,14 +4380,14 @@ function ExpRow({
   const bulletStyle = { backgroundColor: bulletBg } as unknown as Record<string, unknown>;
   return (
     <div
-      className={`relative flex w-full items-center justify-end ${isLeft ? "md:justify-start" : "md:justify-end"}`}
+      className={`relative flex w-full items-center justify-end ${isLeft ? "lg:justify-start" : "lg:justify-end"}`}
     >
       <motion.button
         data-dot
         onClick={onJump}
         aria-label={`${period} - ${role}`}
         style={dotStyle}
-        className="absolute left-[14px] top-8 z-20 flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[3px] border-0 bg-transparent md:left-1/2 md:top-1/2"
+        className="absolute left-[14px] top-8 z-20 flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[3px] border-0 bg-transparent lg:left-1/2 lg:top-1/2"
       >
         <motion.span
           style={haloStyle}
@@ -4263,7 +4397,7 @@ function ExpRow({
       </motion.button>
       {year ? (
         <span
-          className={`pointer-events-none hidden md:block absolute top-1/2 -translate-y-1/2 font-mono text-[11px] font-bold tracking-[0.16em] text-muted ${isLeft ? "left-[calc(50%+28px)]" : "right-[calc(50%+28px)] text-right"}`}
+          className={`pointer-events-none hidden lg:block absolute top-1/2 -translate-y-1/2 font-mono text-[11px] font-bold tracking-[0.16em] text-muted ${isLeft ? "left-[calc(50%+28px)]" : "right-[calc(50%+28px)] text-right"}`}
         >
           {year}
         </span>
@@ -4277,14 +4411,14 @@ function ExpRow({
         whileHover={{ y: -3, scale: 1.01 } as unknown as Record<string, unknown>}
         whileTap={{ scale: 0.98 }}
         style={cardStyle}
-        className={`warm-card relative z-[2] w-[calc(100%-56px)] shrink-0 cursor-pointer p-5 md:w-[440px] md:min-w-[440px] md:max-w-[440px] md:p-6 ${isLeft ? "md:mr-auto md:ml-0" : "md:ml-auto md:mr-0"}`}
+        className={`warm-card relative z-[2] w-[calc(100%-56px)] shrink-0 cursor-pointer p-5 lg:w-[440px] lg:min-w-[440px] lg:max-w-[440px] md:p-6 ${isLeft ? "lg:mr-auto lg:ml-0" : "lg:ml-auto lg:mr-0"}`}
       >
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <Tag tone={e.tone}>{period}</Tag>
               {year ? (
-                <span className="inline-flex md:hidden items-center rounded-full border border-border bg-cream-deep px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest text-muted">
+                <span className="inline-flex lg:hidden items-center rounded-full border border-border bg-cream-deep px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest text-muted">
                   {year}
                 </span>
               ) : null}
@@ -4750,17 +4884,17 @@ function Experience() {
         >
           <div className="relative">
             <div
-              className="pointer-events-none absolute bottom-0 left-[14px] top-3 w-[2px] -translate-x-1/2 bg-border md:left-1/2"
+              className="pointer-events-none absolute bottom-0 left-[14px] top-3 w-[2px] -translate-x-1/2 bg-border lg:left-1/2"
               aria-hidden
             />
             {/* warm pipe - 100% desktop (no mobile split) */}
             <motion.div
-              className="pointer-events-none absolute left-[14px] top-3 w-[18px] origin-top -translate-x-1/2 bg-terracotta/18 blur-[8px] md:left-1/2"
+              className="pointer-events-none absolute left-[14px] top-3 w-[18px] origin-top -translate-x-1/2 bg-terracotta/18 blur-[8px] lg:left-1/2"
               style={{ scaleY: pipe, height: "100%" } as unknown as Record<string, unknown>}
               aria-hidden
             />
             <motion.div
-              className="pointer-events-none absolute left-[14px] top-3 w-[5px] origin-top -translate-x-1/2 bg-terracotta md:left-1/2"
+              className="pointer-events-none absolute left-[14px] top-3 w-[5px] origin-top -translate-x-1/2 bg-terracotta lg:left-1/2"
               style={
                 {
                   scaleY: pipe,
