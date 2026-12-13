@@ -39,7 +39,6 @@ import {
 } from "lucide-react";
 /* brand full-color icons - simple-icons + local asseticon via react-icons/si (Draw.io kept via si) */
 import {
-  SiArduino,
   SiDiagramsdotnet,
   SiEspressif,
   SiGit,
@@ -2460,7 +2459,6 @@ const stackGallery: { id: string; title: Record<Lang, string>; tiles: Tile[] }[]
     id: "iot",
     title: { id: "IoT & Hardware", en: "IoT & Hardware" },
     tiles: [
-      { label: "Arduino", Icon: SiArduino, brand: true, color: "#00979D" },
       { label: "ESP32", Icon: SiEspressif, brand: true, color: "#E7352C" },
     ],
   },
