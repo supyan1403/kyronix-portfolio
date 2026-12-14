@@ -5194,13 +5194,11 @@ function Lab() {
   // trigger animasi bertahap kartu 01 → 02 → 03
   const labCanvasRef = useRef<HTMLDivElement>(null);
   const labPlay = useInView(labCanvasRef, { amount: 0.25, once: true });
-  const labPhaseTags = ["PHASE ALPHA // ARCHITECTURE", "PHASE BETA // ASSEMBLY", "PHASE GAMMA // DEPLOY"] as const;
   const labStepsMeta = [
     { code: "SYS-01 // INPUT" },
     { code: "SYS-02 // PROCESS" },
     { code: "SYS-03 // OUTPUT" },
   ] as const;
-  // PCB - static V: 01 & 03 naik, 02 tengah-bawah; jalur derive dari positions (tidak draggable)
   const STAGE_W = 1360;
   const STAGE_H = 410;
   const V_POS = {
@@ -5355,222 +5353,46 @@ function Lab() {
           </motion.div>
         </div>
       </section>
-      {/* Steps - V: 01 & 03 naik, 02 turun; parallax renggang → fix → renggang + PCB */}
+      {/* Steps - 3 kartu sederhana, bertumpuk vertikal mobile / horizontal desktop */}
       <section
-        ref={labStepsRef}
-        className="relative overflow-x-clip px-4 sm:px-[5vw] pb-[10vh] pt-0 max-md:pb-[6vh] max-md:pt-2"
+        className="relative px-4 sm:px-[5vw] pb-[10vh] pt-0 max-md:pb-[6vh] max-md:pt-2"
       >
-        <div
-          ref={labCanvasRef}
-          className="relative mx-auto w-full overflow-visible max-md:min-h-0"
-          style={isMobile ? undefined : { height: Math.round(STAGE_H * stageScale) }}
-        >
-          {/* pengukur lebar (tidak ikut di-scale) */}
-          <div
-            ref={stageWrapRef}
-            className="absolute inset-x-0 top-0 max-md:static"
-            style={isMobile ? undefined : { height: STAGE_H }}
-          >
-            <div
-              className="relative max-md:w-full"
-              style={
-                isMobile
-                  ? undefined
-                  : {
-                      position: "absolute",
-                      left: "50%",
-                      top: 0,
-                      width: STAGE_W,
-                      height: STAGE_H,
-                      marginLeft: -STAGE_W / 2,
-                      transform: `scale(${stageScale})`,
-                      transformOrigin: "top center",
-                    }
-              }
+        <div className="mx-auto max-w-6xl grid grid-cols-1 sm:grid-cols-3 gap-6">
+          {steps.map((step, idx) => (
+            <motion.div
+              key={step.title}
+              initial={{ opacity: 0, y: 20 }}
+              animate={labInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{
+                duration: 0.5,
+                ease: EASE,
+                delay: labInView ? 0.15 + idx * 0.1 : 0.04 + idx * 0.04,
+              }}
+              className="relative flex min-h-[260px] flex-col overflow-hidden rounded-[16px] border border-[#C4713C]/30 bg-[#1A1816] p-5 md:p-6"
             >
-              <motion.div
-                aria-hidden
-                className="pointer-events-none absolute inset-0 opacity-[0.06] max-md:hidden"
-                style={
-                  {
-                    y: labParallaxOff ? 0 : labStepsGridY,
-                    backgroundImage: `radial-gradient(circle at 1px 1px, rgba(245,239,230,0.9) 1px, transparent 0)`,
-                    backgroundSize: "24px 24px",
-                  } as unknown as Record<string, unknown>
-                }
-              />
-              <svg
-                className="absolute inset-0 w-full h-full pointer-events-none z-0 hidden md:block"
-                aria-hidden
-              >
-                <defs>
-                  <linearGradient id="traceGradV" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stopColor="#C4713C" />
-                    <stop offset="50%" stopColor="#f59e0b" />
-                    <stop offset="100%" stopColor="#C4713C" />
-                  </linearGradient>
-                  <filter id="glowV" x="-20%" y="-20%" width="140%" height="140%">
-                    <feGaussianBlur stdDeviation="3.5" result="blur" />
-                    <feMerge>
-                      <feMergeNode in="blur" />
-                      <feMergeNode in="SourceGraphic" />
-                    </feMerge>
-                  </filter>
-                </defs>
-                <path
-                  ref={basePath1}
-                  d={traceNow.d1}
-                  pathLength={1}
-                  fill="none"
-                  stroke="#3A3632"
-                  strokeWidth="3"
-                  strokeOpacity="0.55"
-                  className="lab-trace"
-                />
-                <path
-                  ref={basePath2}
-                  d={traceNow.d2}
-                  pathLength={1}
-                  fill="none"
-                  stroke="#3A3632"
-                  strokeWidth="3"
-                  strokeOpacity="0.55"
-                  className="lab-trace"
-                />
-                <path
-                  ref={pulsePath1}
-                  d={traceNow.d1}
-                  fill="none"
-                  stroke="url(#traceGradV)"
-                  strokeWidth="3"
-                  filter="url(#glowV)"
-                  strokeDasharray="40 120"
-                  className={`lab-trace-pulse ${labPlay ? "is-in" : ""}`}
-                />
-                <path
-                  ref={pulsePath2}
-                  d={traceNow.d2}
-                  fill="none"
-                  stroke="url(#traceGradV)"
-                  strokeWidth="3"
-                  filter="url(#glowV)"
-                  strokeDasharray="40 120"
-                  className={`lab-trace-pulse ${labPlay ? "is-in" : ""}`}
-                />
-              </svg>
-              {/* Desktop V abs - 01 & 03 naik, 02 turun; Mobile stack sejajar */}
-              {steps.map((step, idx) => {
-                const cmds =
-                  lang === "en"
-                    ? ([
-                        "> understand --analyze",
-                        "> assemble --orchestrate",
-                        "> run --deploy",
-                      ] as const)
-                    : ([
-                        "> pahami --analyze",
-                        "> rakit --orchestrate",
-                        "> jalankan --deploy",
-                      ] as const);
-                const meta = labStepsMeta[idx]!;
-                return (
-                  // OUTER: pemegang posisi V - bebas dari `position:relative` & `transform` milik .warm-card
-                  <motion.div
-                    key={step.title}
-                    style={
-                      {
-                        // mobile: kartu ditumpuk statis - nolkan offset V supaya 02 & 03 tidak terdorong ke kanan
-                        x: isMobile ? 0 : cardXY[idx]!.x,
-                        y: isMobile ? 0 : cardXY[idx]!.y,
-                        opacity: labCardFade,
-                        "--lab-card": `${vCard}px`,
-                      } as unknown as Record<string, unknown>
-                    }
-                    className="absolute top-0 left-0 z-10 will-change-transform max-md:static max-md:mx-auto max-md:mb-4 max-md:w-full max-md:max-w-[340px] md:w-[var(--lab-card)]"
+              <div className="relative flex items-center justify-between">
+                <span className="font-mono text-[10px] tracking-[0.16em] text-[#C4713C]">{labStepsMeta[idx].code}</span>
+                <span className="rounded-[4px] bg-white/[0.06] px-1.5 py-0.5 font-mono text-[10px] font-bold tracking-widest text-white/40">0{idx + 1}</span>
+              </div>
+              <h3 className="relative mt-3 font-display text-[clamp(1.25rem,3vw,1.5rem)] font-black uppercase leading-none tracking-[-0.02em] text-[#F5EFE6]">
+                {step.title}
+              </h3>
+              <div className="relative mt-2 h-[2px] w-7 bg-[#C4713C]/70" />
+              <p className="relative mt-3 flex-1 text-[12px] leading-[1.6] text-white/45 md:text-[12.5px]">
+                {step.desc}
+              </p>
+              <div className="mt-auto pt-6 flex flex-wrap gap-2">
+                {step.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-2 py-0.5 rounded-full border border-[#C4713C]/30 bg-[#C4713C]/10 text-[10px] font-bold tracking-widest text-[#C4713C]"
                   >
-                    {/* port PCB - nempel di tepi kartu, otomatis ikut gerak bareng kartu.
-                    dirender SEBELUM glow/kartu (z-0) supaya separuh lingkarannya tertutup kartu */}
-                    {idx < 2 && (
-                      <span
-                        aria-hidden
-                        className="pointer-events-none absolute right-0 top-1/2 z-0 hidden -translate-y-1/2 translate-x-1/2 md:block"
-                      >
-                        <span className="flex h-[12px] w-[12px] items-center justify-center rounded-full border-2 border-terracotta bg-[#1A1816]">
-                          <span
-                            className="lab-via-ring block h-[5px] w-[5px] rounded-full bg-terracotta"
-                            style={{ animationDelay: `${0.5 + idx * 0.28}s` }}
-                          />
-                        </span>
-                      </span>
-                    )}
-                    {idx > 0 && (
-                      <span
-                        aria-hidden
-                        className="pointer-events-none absolute left-0 top-1/2 z-0 hidden -translate-y-1/2 -translate-x-1/2 md:block"
-                      >
-                        <span className="flex h-[12px] w-[12px] items-center justify-center rounded-full border-2 border-terracotta bg-[#1A1816]">
-                          <span
-                            className="lab-via-ring block h-[5px] w-[5px] rounded-full bg-terracotta"
-                            style={{ animationDelay: `${0.64 + idx * 0.28}s` }}
-                          />
-                        </span>
-                      </span>
-                    )}
-                    {/* GLOW: pembawa box-shadow terracotta (di luar .warm-card biar tidak tabrak hover) */}
-                    <div
-                      className={`lab-card-glow ${labPlay ? "is-in" : ""}`}
-                      style={{ animationDelay: `${idx * 0.28}s, ${1.5 + idx * 0.55}s` }}
-                    >
-                      {/* RISE: naik + clip reveal */}
-                      <div
-                        className={`lab-card-wrap ${labPlay ? "is-in" : ""}`}
-                        style={{ animationDelay: `${idx * 0.28}s` }}
-                      >
-                        <div className="relative flex min-h-[260px] flex-col overflow-hidden rounded-[16px] border border-[#C4713C]/30 bg-[#1A1816] p-5 md:min-h-[300px] md:p-5">
-                          {/* corner dots - tema warm */}
-                          <span aria-hidden className="pointer-events-none absolute left-3 top-3 h-[3px] w-[3px] bg-[#C4713C]/60" />
-                          <span aria-hidden className="pointer-events-none absolute right-3 top-3 h-[3px] w-[3px] bg-[#C4713C]/60" />
-                          <span aria-hidden className="pointer-events-none absolute left-3 bottom-3 h-[3px] w-[3px] bg-[#C4713C]/60" />
-                          <span aria-hidden className="pointer-events-none absolute right-3 bottom-3 h-[3px] w-[3px] bg-[#C4713C]/60" />
-                          {/* grid halus */}
-                          <div aria-hidden className="pointer-events-none absolute inset-0 opacity-[0.05]" style={{ backgroundImage: "linear-gradient(to right, rgba(245,239,230,0.9) 1px, transparent 1px), linear-gradient(to bottom, rgba(245,239,230,0.9) 1px, transparent 1px)", backgroundSize: "20px 20px" } as React.CSSProperties} />
-                          {/* watermark 01 besar kanan - tipis, outline */}
-                          <span aria-hidden className="pointer-events-none absolute right-1 top-8 select-none font-display text-[92px] font-black leading-none tracking-tight text-white/[0.07] md:text-[110px] [ -webkit-text-stroke: 1px rgba(245,239,230,0.10) ]">
-                            0{idx + 1}
-                          </span>
-                          {/* grid vignette top */}
-                          <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 h-[160px] w-[160px] rounded-full bg-[#C4713C]/[0.10] blur-[28px]" />
-                          {/* header: SYS kiri, 01 badge kanan terracotta */}
-                          <div className="relative flex items-center justify-between">
-                            <span className="font-mono text-[10px] tracking-[0.16em] text-[#C4713C]">{meta.code}</span>
-                            <span className="rounded-[4px] bg-white/[0.06] px-1.5 py-0.5 font-mono text-[10px] font-bold tracking-widest text-white/40">0{idx + 1}</span>
-                          </div>
-                          {/* title */}
-                          <h3 className="relative mt-3 font-display text-[clamp(1.55rem,4.5vw,1.9rem)] font-black uppercase leading-none tracking-[-0.02em] text-[#F5EFE6]">
-                            {step.title}
-                          </h3>
-                          <div className="relative mt-2 h-[2px] w-7 bg-[#C4713C]/70" />
-                          {/* desc */}
-                          <p className="relative mt-3 max-w-[92%] text-[12px] leading-[1.6] text-white/45 md:text-[12.5px]">
-                            {step.desc}
-                          </p>
-                          {/* footer: left accent line + NODE 01 kanan */}
-                          <div className="relative mt-auto flex items-end justify-between gap-3 pt-6">
-                            <span aria-hidden className="absolute left-0 top-5 h-8 w-[1.5px] bg-white/10" />
-                            <span className="pl-3 font-mono text-[10px] tracking-wide text-white/0">.</span>
-                            <span className="flex flex-col items-end leading-none">
-                              <span className="font-mono text-[9px] tracking-[0.18em] text-white/25">NODE</span>
-                              <span className="font-display text-[26px] font-black tracking-tight text-[#C4713C]">0{idx + 1}</span>
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </div>
-          </div>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          ))}
         </div>
       </section>
     </div>
