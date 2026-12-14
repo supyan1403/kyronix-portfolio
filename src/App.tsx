@@ -5165,6 +5165,8 @@ function Lab() {
   const labGridY = useTransform(openingProgress, [0, 1], [22, -22]);
   const labTitleY = useTransform(openingProgress, [0, 1], [14, -14]);
   const labInView = useInView(openingRef, { amount: 0.35, margin: "0px 0px -12% 0px" });
+  const labCardsRef = useRef<HTMLElement>(null);
+  const labCardsInView = useInView(labCardsRef, { once: true, amount: 0.2 });
   // Parallax 3 tahap - masuk: HILANG → RENGGANG → POSISI · keluar: POSISI → RENGGANG → HILANG
   const labStepsRef = useRef<HTMLElement>(null);
   const { scrollYProgress: labStepsProgress } = useScroll({
@@ -5355,6 +5357,7 @@ function Lab() {
       </section>
       {/* Steps - 3 kartu sederhana, bertumpuk vertikal mobile / horizontal desktop */}
       <section
+        ref={labCardsRef}
         className="relative px-4 sm:px-[5vw] pb-[10vh] pt-0 max-md:pb-[6vh] max-md:pt-2"
       >
         <div className="mx-auto max-w-6xl grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -5362,11 +5365,11 @@ function Lab() {
             <motion.div
               key={step.title}
               initial={{ opacity: 0, y: 20 }}
-              animate={labInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              animate={labCardsInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{
                 duration: 0.5,
                 ease: EASE,
-                delay: labInView ? 0.15 + idx * 0.1 : 0.04 + idx * 0.04,
+                delay: labCardsInView ? 0.15 + idx * 0.1 : 0.04 + idx * 0.04,
               }}
               className="relative flex min-h-[260px] flex-col overflow-hidden rounded-[16px] border border-[#C4713C]/30 bg-[#1A1816] p-5 md:p-6"
             >
