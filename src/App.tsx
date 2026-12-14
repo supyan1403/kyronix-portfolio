@@ -576,7 +576,7 @@ function Intro({ onDone }: { onDone: () => void }) {
 
   const LINES: { prompt: string; text: string }[] = [
     { prompt: "$", text: "whoami" },
-    { prompt: ">", text: "supyan sauri - system architect" },
+    { prompt: ">", text: "supyan sauri - ai-native builder" },
     { prompt: "$", text: "boot kyronix.my.id" },
   ];
   const [lineIdx, setLineIdx] = useState(0);
